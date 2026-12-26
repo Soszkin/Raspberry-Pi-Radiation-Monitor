@@ -1,0 +1,18 @@
+[Unit]
+Description=Licznik Geigera
+Wants=network-online.target
+After=network-online.target influxdb.service
+StartLimitIntervalSec=0
+
+[Service]
+Type=notify
+User=pi
+WorkingDirectory=/home/pi/geiger
+Environment=PYTHONUNBUFFERED=1
+ExecStart=/usr/bin/python3 /home/pi/geiger/counter.py
+Restart=always
+RestartSec=5
+WatchdogSec=60
+
+[Install]
+WantedBy=multi-user.target
