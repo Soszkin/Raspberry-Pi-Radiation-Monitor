@@ -1,3 +1,5 @@
+**Polski** | [English](README.en.md)
+
 # ☢️ Raspberry Pi Radiation Monitor (µSv/h & CPM)
 
 System monitorowania promieniowania jonizującego (tła) w czasie rzeczywistym zlokalizowany w Warszawie (Kabaty). Projekt wykorzystuje Raspberry Pi do zliczania impulsów z licznika Geigera i przesyłania danych do chmury InfluxDB, z wizualizacją w profesjonalnym dashboardzie Grafana.
